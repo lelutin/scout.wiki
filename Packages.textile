@@ -1,0 +1,34 @@
+Packaging for Tomtom is currently available for the following distributions:
+
+* Fedora (work in progress)
+* Ubuntu
+
+h2. Fedora
+
+Packaging in rpm format, for inclusion in the Fedora distribution, is the initiative of Ankur Sinha's. The package is currently a work in progress. It is being reviewed by people from the Fedora community.
+
+When finished, the package should be available under Fedora with the command:
+
+<pre>
+sudo yum install tomtom
+</pre>
+
+h2. Ubuntu
+
+Packaging for Ubuntu is done by myself. Currently, packages for Hardy, Jaunty, Karmic and Lucid are available. See :
+
+"https://launchpad.net/~gabriel-filion/+archive/tomtom":launchpad
+
+To use this ppa, click on the "Technical details about this PPA" link, choose your version, copy the two lines in the rectangle box and paste them in your @/etc/apt/sources.list@ file.
+
+If you are running Karmic or Lucid, the task is even simpler. Just run the following command in a terminal:
+
+<pre>
+sudo add-apt-repository ppa:gabriel-filion/tomtom
+</pre>
+
+[launchpad]https://launchpad.net/~gabriel-filion/+archive/tomtom
+
+h2. Maintainers
+
+If you want to maintain packages for any distribution, let me know by e-mail and I'll gladly work with you to get things in order. The Ubuntu packages are currentlly done by myself and possibly contain some packaging-related weirdnesses. So I'll gladly let go of packaging if someone with more experience volunteers (that is, more than 0 experience :) )
