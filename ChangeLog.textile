@@ -1,3 +1,7 @@
+Changes for 0.3.2:
+* man page build mechanism + man page for main app + auto version/date tag with .gitattributes
+* Project renamed __Scout__
+
 Changes for 0.3.1:
 
 * Improved Ctrl-C handling to cover more execution time.
