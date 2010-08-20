@@ -1,0 +1,22 @@
+Tomtom reads a configuration file to adapt its behaviour to systems and users.
+
+h1. Location
+
+Three locations are searched for configuration files: one system-wide location and two user-secific locations. Each configuration file can override values set in files read previously. They are read in this order:
+
+* The system-wide configuration is searched in @/etc/tomtom.conf@
+* The first user-specific file is searched in @~/.tomtom/config@ (with @~@ being the user's home directory)
+* The second user configuration file is searched in @~/.config/tomtom/config@
+
+User-specific configuration can be found in two locations. This is merely for convenience. Historically, user configuration files were placed in users' home directories as hidden files. A new convention of centralizing all configuration in a single @.config@ directory is slowly getting accepted. This new convention makes it a lot easier for users to backup important data from their home directory. The latter is the preferred solution, and is thus takes the highest priority.
+
+h1. Format
+
+The format used in the configuration file is the same as that used in INI files in Windows. It is separated into sections, which contain pairs of keys and values. The main section is named "tomtom". The keys should usually be identical to the long options they refer to on the command line, without the @--@ prefix. For example, the option @--application=Gnote@ on the command line would be written @application=Gnote@ in the configuration file. Lines beginning with the @#@ character are comments (they are ignored).
+
+Here's an example configuration file that defines Tomboy as the default application that Tomtom should connect to (should there be both Tomtom and Gnote installed on the same machine):
+
+<pre>
+[tomtom]
+application=Tomboy
+</pre>
