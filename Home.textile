@@ -1,12 +1,12 @@
-h1. Tomtom
+h1. Scout
 
-Tomtom is a CLI(Command Line Interface) for the note taking applications "Tomboy notes":tomboy_homepage and "Gnote":gnote_homepage. It is written in Python and uses the "dbus-python":dbus_python_homepage library to communicate with the applications.
+Scout is a CLI(Command Line Interface) for the note taking applications "Tomboy notes":tomboy_homepage and "Gnote":gnote_homepage. It is written in Python and uses the "dbus-python":dbus_python_homepage library to communicate with the applications.
 
-If only one of the two supported note-taking application is installed, Tomtom will automatically use it. In the case that both applications are installed on the same machine, [[configuration|Configuration]] can be used to specify which one should be used.
+If only one of the two supported note-taking application is installed, Scout will automatically use it. In the case that both applications are installed on the same machine, [[configuration|Configuration]] can be used to specify which one should be used.
 
 Current[1] version includes ability to list, display and delete notes and to search for text inside the notes. It is also possible to extract the note-taking application's version number.
 
-To install Tomtom from source, simply download a tarball or clone the git repository and run the following command inside the code directory:
+To install Scout from source, simply download a tarball or clone the git repository and run the following command inside the code directory:
 
 <pre>
 sudo python setup.py install
