@@ -1,3 +1,8 @@
+Changes for 0.3.1:
+
+* Improved Ctrl-C handling to cover more execution time.
+* Fixed the @setup.py@ script so that packaging is possible and so that build doesn't require the dbus library.
+
 Changes for 0.3:
 
 * New @version@ action shows information about the note application's version
