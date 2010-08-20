@@ -1,1 +1,8 @@
-Welcome to the tomtom wiki!
+h1. Tomtom
+
+Tomtom is a CLI(Command Line Interface) for "Tomboy notes":tomboy_homepage that uses DBus. It is written in Python and uses the ''python-dbus'' library.
+
+Current[1] version includes ability to list and display notes and to search for text inside the notes.
+
+[tomboy_homepage]http://projects.gnome.org/tomboy/
+fn1. See [[what's new|ChangeLog]]
