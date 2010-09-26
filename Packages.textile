@@ -29,6 +29,17 @@ sudo add-apt-repository ppa:gabriel-filion/scout
 
 [launchpad]https://launchpad.net/~gabriel-filion/+archive/scout
 
+h2. Debian
+
+Currently, native Debian packages are not generated. However, the Ubuntu packages have very simple requirements so it is possible to use them with Debian. I personally use the  "maverick" package from the PPA for a Debian unstable system.
+
+<pre>
+sudo bash -c "echo 'deb http://ppa.launchpad.net/gabriel-filion/scout/ubuntu maverick main' >> /etc/apt/sources.list"
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 649135D9
+sudo apt-get update
+sudo apt-get install scout
+</pre>
+
 h2. Maintainers
 
 If you want to maintain packages for any distribution, let me know by e-mail and I'll gladly work with you to get things in order. The Ubuntu packages are currentlly done by myself and possibly contain some packaging-related weirdnesses. So I'll gladly let go of packaging if someone with more experience volunteers (that is, more than 0 experience :) )
