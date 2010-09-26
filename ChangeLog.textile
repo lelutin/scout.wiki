@@ -1,3 +1,12 @@
+Changes for 0.4:
+* cleaner Ctrl-C handling
+* lots of stylistic refactoring
+* refactors that remove functions (that were uselessly split)
+* cleanup in tests: files were renamed and @data.py@ was split
+* @DISPLAY@ can be forced through command line option @--display@ or config option @display@
+* @-T@ selects untagged notes
+* @-B@ selects unbooked notes
+
 Changes for 0.3.2:
 * man page build mechanism + man page for main app + auto version/date tag with .gitattributes
 * Project renamed __Scout__
