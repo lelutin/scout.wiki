@@ -1,13 +1,11 @@
 Packaging for Scout is currently available for the following distributions:
 
-* Fedora (work in progress)
-* Ubuntu
+* Fedora Core 13 and 14
+* Ubuntu, via a PPA
 
 h2. Fedora
 
-Packaging in rpm format, for inclusion in the Fedora distribution, is the initiative of Ankur Sinha's. The package is currently a work in progress. It is being reviewed by people from the Fedora community.
-
-When finished, the package should be available under Fedora with the command:
+To install scout under Fedora Core 13 or 14, simply use the following command:
 
 <pre>
 sudo yum install scout
@@ -15,23 +13,23 @@ sudo yum install scout
 
 h2. Ubuntu
 
-Packaging for Ubuntu is done by myself. Currently, packages for Hardy, Jaunty, Karmic and Lucid are available. See :
+Currently, packages for Hardy, Jaunty, Karmic, Lucid and Maverick are available. See :
 
 "https://launchpad.net/~gabriel-filion/+archive/scout":launchpad
 
-To use this ppa, click on the "Technical details about this PPA" link, choose your version, copy the two lines in the rectangle box and paste them in your @/etc/apt/sources.list@ file.
-
-If you are running Karmic or Lucid, the task is even simpler. Just run the following command in a terminal:
+To use this ppa, if you are running Karmic, Lucid or Maverick, just run the following command in a terminal:
 
 <pre>
 sudo add-apt-repository ppa:gabriel-filion/scout
 </pre>
 
+If you are using older versions of Ubuntu, click on the "Technical details about this PPA" link, choose your version, copy the two lines in the rectangle box and paste them in your @/etc/apt/sources.list@ file.
+
 [launchpad]https://launchpad.net/~gabriel-filion/+archive/scout
 
 h2. Debian
 
-Currently, native Debian packages are not generated. However, the Ubuntu packages have very simple requirements so it is possible to use them with Debian. I personally use the  "maverick" package from the PPA for a Debian unstable system.
+Currently, native Debian packages are not generated. However, the Ubuntu packages have very simple requirements so it is possible to use them with Debian. I have personally been using the "maverick" package from the PPA for a Debian unstable system for some time.
 
 <pre>
 sudo bash -c "echo 'deb http://ppa.launchpad.net/gabriel-filion/scout/ubuntu maverick main' >> /etc/apt/sources.list"
@@ -42,4 +40,7 @@ sudo apt-get install scout
 
 h2. Maintainers
 
-If you want to maintain packages for any distribution, let me know by e-mail and I'll gladly work with you to get things in order. The Ubuntu packages are currentlly done by myself and possibly contain some packaging-related weirdnesses. So I'll gladly let go of packaging if someone with more experience volunteers (that is, more than 0 experience :) )
+* Fedora : Official packages by Ankur Sinha
+* Ubuntu : Unofficial packages done by myself
+
+If you want to maintain packages for any distribution, let me know by e-mail and I'll gladly work with you to get things in order. I would certainly give out the Ubuntu packaging to someone with more packaging experience and with the intent of pushing the package in the main repositories.
