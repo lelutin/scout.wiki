@@ -23,7 +23,11 @@ To use this ppa, if you are running Karmic, Lucid or Maverick, just run the foll
 sudo add-apt-repository ppa:gabriel-filion/scout
 </pre>
 
-If you are using older versions of Ubuntu, click on the "Technical details about this PPA" link, choose your version, copy the two lines in the rectangle box and paste them in your @/etc/apt/sources.list@ file.
+If you are using older versions of Ubuntu, click on the "Technical details about this PPA" link, choose your version, copy the two lines in the rectangle box and paste them in your @/etc/apt/sources.list@ file. Then add the PPA's public key to your apt keyring:
+
+<pre>
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 649135D9
+</pre>
 
 [launchpad]https://launchpad.net/~gabriel-filion/+archive/scout
 
