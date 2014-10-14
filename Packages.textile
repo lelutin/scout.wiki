@@ -2,7 +2,7 @@ Packaging for Scout is currently available for the following distributions:
 
 * Fedora Core 13 and 14
 * Ubuntu, via a PPA
-* Gentoo, via https://bugs.gentoo.org/show_bug.cgi?id=525434
+* Gentoo, via "https://bugs.gentoo.org/show_bug.cgi?id=525434":gentoo
 
 h2. Fedora
 
@@ -31,6 +31,7 @@ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 649135D9
 </pre>
 
 [launchpad]https://launchpad.net/~gabriel-filion/+archive/scout
+[gentoo]https://bugs.gentoo.org/show_bug.cgi?id=525434
 
 h2. Debian
 
