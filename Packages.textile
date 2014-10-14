@@ -2,6 +2,7 @@ Packaging for Scout is currently available for the following distributions:
 
 * Fedora Core 13 and 14
 * Ubuntu, via a PPA
+* Gentoo, via https://bugs.gentoo.org/show_bug.cgi?id=525434
 
 h2. Fedora
 
