@@ -1,3 +1,11 @@
+Changes for 1.0:
+* new action 'tag' to manage tags on notes
+* 'list' action can take note names to list information about these notes specifically
+* new action 'edit' for modifying note content with your favorite editor
+* migrate codebase to python 3
+* migrate test framework to mox3
+* bump dbus-python requirement to 1.2.16 instead of 1.2.4
+
 Changes for 0.4:
 * cleaner Ctrl-C handling
 * lots of stylistic refactoring
